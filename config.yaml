@@ -83,3 +83,5 @@ domains:
     types: [A]
   - name: hkaxshort.weixin.qq.com
     types: [A]
+  - name: szextshort.weixin.qq.com
+    types: [A]
